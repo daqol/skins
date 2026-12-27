@@ -69,8 +69,9 @@
   <p style="font-size: 40px;"> </p>
 <a target="_blank" rel="noopener noreferrer nofollow" href="https://imgur.com/PYQCyL9.png"><img src="https://imgur.com/PYQCyL9.png" alt="screenshot096" style="max-width: 100%;"></a>
 
-<h1><a Please if you are gonna take the chiikawa objects give credits to osu/users/11601414
-      ></a>
+<h1><a Please if you are gonna take the chiikawa objects give credits to osu/users/11601414 </h1>
+  <p style="font-size: 40px;"> </p>
+
       
 <h1><a href="https://www.mediafire.com/file/2xebvnkotr3yid0/chiikawa+eunha.osk/file" rel="nofollow"> CHIIKAWA EUNHA </a> </h1>
   <p style="font-size: 40px;"> </p>
